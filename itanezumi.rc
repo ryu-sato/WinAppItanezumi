@@ -1,0 +1,346 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 日本語 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_JPN)
+#ifdef _WIN32
+LANGUAGE LANG_JAPANESE, SUBLANG_DEFAULT
+#pragma code_page(932)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+ITANEZUMI ACCELERATORS DISCARDABLE 
+BEGIN
+    "N",            IDM_FILE_NEW,           VIRTKEY, CONTROL, NOINVERT
+    "O",            IDM_FILE_OPEN,          VIRTKEY, CONTROL, NOINVERT
+    "S",            IDM_FILE_SAVE,          VIRTKEY, CONTROL, NOINVERT
+    VK_F1,          IDM_PLAY1,              VIRTKEY, NOINVERT
+    VK_F1,          IDM_RECORD1,            VIRTKEY, SHIFT, NOINVERT
+    VK_F2,          IDM_PLAY2,              VIRTKEY, NOINVERT
+    VK_F2,          IDM_RECORD2,            VIRTKEY, SHIFT, NOINVERT
+    VK_F3,          IDM_PLAY3,              VIRTKEY, NOINVERT
+    VK_F3,          IDM_RECORD3,            VIRTKEY, SHIFT, NOINVERT
+    VK_F4,          IDM_PLAY4,              VIRTKEY, NOINVERT
+    VK_F4,          IDM_RECORD4,            VIRTKEY, SHIFT, NOINVERT
+    VK_F5,          IDM_PLAY5,              VIRTKEY, NOINVERT
+    VK_F5,          IDM_RECORD5,            VIRTKEY, SHIFT, NOINVERT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+ITANEZUMI MENU DISCARDABLE 
+BEGIN
+    POPUP "ファイル(&F)"
+    BEGIN
+        MENUITEM "新規作成(&N)\tCtrl + N",      IDM_FILE_NEW
+        MENUITEM "開く(&O)...\tCtrl + O",       IDM_FILE_OPEN
+        MENUITEM SEPARATOR
+        MENUITEM "保存(&S)\tCtrl + S",          IDM_FILE_SAVE
+        MENUITEM "名前を付けて保存(&A)...",     IDM_FILE_SAVE_AS
+        MENUITEM "すべて保存(&L)",              IDM_FILE_SAVE_ALL
+        MENUITEM SEPARATOR
+        MENUITEM "終了(&X)",                    IDM_FILE_EXIT
+    END
+    POPUP "編集(&E)"
+    BEGIN
+        MENUITEM "設定(&O)...",                 IDM_EDIT_OPTION
+        MENUITEM "データ(&D)...",               IDM_EDIT_DATA
+    END
+    POPUP "ヘルプ(&H)"
+    BEGIN
+        MENUITEM "バージョン情報(&A)",          IDM_HELP_APPLICATION
+    END
+END
+
+IDR_MENU_POPUP MENU DISCARDABLE 
+BEGIN
+    POPUP "NULL"
+    BEGIN
+        MENUITEM "新規作成(&N)\tCtrl + N",      IDM_FILE_NEW
+        MENUITEM "開く(&O)...\tCtrl + O",       IDM_FILE_OPEN
+        MENUITEM SEPARATOR
+        MENUITEM "保存(&S)\tCtrl + S",          IDM_FILE_SAVE
+        MENUITEM "名前をつけて保存(&A)...",     IDM_FILE_SAVE_AS
+        MENUITEM SEPARATOR
+        POPUP "編集(&E)"
+        BEGIN
+            MENUITEM "設定(&O)...",                 IDM_EDIT_OPTION
+            MENUITEM "データ(&D)...",               IDM_EDIT_DATA
+        END
+    END
+END
+
+IDR_MENU_TASKTRAY MENU DISCARDABLE 
+BEGIN
+    POPUP "NULL"
+    BEGIN
+        MENUITEM "ウィンドウ表示",              IDM_SHOW
+        MENUITEM "設定(&O)...",                 IDM_EDIT_OPTION
+        MENUITEM SEPARATOR
+        MENUITEM "バージョン情報(&A)",          IDM_HELP_APPLICATION
+        MENUITEM SEPARATOR
+        MENUITEM "終了(&E)",                    IDM_FILE_EXIT
+    END
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_OPTION DIALOG DISCARDABLE  0, 0, 239, 239
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "ﾀﾞｲｱﾛｸﾞ"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    CONTROL         "自動で再生する",IDC_IFPLAYAUTO,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,17,40,62,10
+    CONTROL         "一回だけ実行",IDC_AUTOPLAY_ONETIME,"Button",
+                    BS_AUTORADIOBUTTON | WS_GROUP,26,70,56,10
+    CONTROL         "分単位(毎分)",IDC_AUTOPLAY_EVERYMINUTE,"Button",
+                    BS_AUTORADIOBUTTON,26,82,55,10
+    CONTROL         "時間単位(毎時間)",IDC_AUTOPLAY_EVERYHOUR,"Button",
+                    BS_AUTORADIOBUTTON,26,94,69,10
+    CONTROL         "日単位(毎日)",IDC_AUTOPLAY_EVERYDAY,"Button",
+                    BS_AUTORADIOBUTTON,26,106,55,10
+    CONTROL         "週単位(毎週)",IDC_AUTOPLAY_EVERYWEEK,"Button",
+                    BS_AUTORADIOBUTTON,26,118,73,12
+    EDITTEXT        IDC_AUTOPLAY_SETTIME_D,126,100,15,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_AUTOPLAY_SETTIME_H,153,100,15,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_AUTOPLAY_SETTIME_M,149,118,15,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_AUTOPLAY_SETTIME_S,176,118,15,12,ES_AUTOHSCROLL
+    CONTROL         "すぐに記録開始",IDC_RECORD_SOON,"Button",
+                    BS_AUTORADIOBUTTON | WS_GROUP,14,160,62,10
+    CONTROL         "記録前にメッセージボックスを表示",IDC_RECORD_MSGBOX,
+                    "Button",BS_AUTORADIOBUTTON,14,172,115,10
+    CONTROL         "一定時間後に記録開始",IDC_RECORD_WAIT,"Button",
+                    BS_AUTORADIOBUTTON,14,184,84,10
+    EDITTEXT        IDC_RECORD_WAITTIME,102,183,13,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_COMMENT,24,220,197,12,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,180,151,50,14
+    PUSHBUTTON      "ｷｬﾝｾﾙ",IDCANCEL,180,174,50,14
+    GROUPBOX        "自動再生",IDC_STATIC,8,28,223,115
+    CONTROL         "",IDC_STATIC,"Static",SS_GRAYRECT,3,21,233,3
+    GROUPBOX        "単位",IDC_STATIC,19,56,95,79
+    LTEXT           "DataName",IDC_DATANAME,6,7,94,8
+    LTEXT           "設定時間",IDC_STATIC,137,75,28,8
+    LTEXT           "日",IDC_STATIC,144,103,8,8
+    LTEXT           "時",IDC_STATIC,171,103,8,8
+    LTEXT           "分",IDC_STATIC,166,121,8,8
+    LTEXT           "秒",IDC_STATIC,193,121,8,8
+    GROUPBOX        "記録",IDC_STATIC,8,148,149,53
+    LTEXT           "秒後",IDC_STATIC,119,185,15,8
+    LTEXT           "このデータに関するコメント",IDC_STATIC,11,208,79,8
+END
+
+IDD_EDIT_DATA DIALOG DISCARDABLE  0, 0, 299, 195
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "データ編集"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    LISTBOX         IDC_DATALIST,9,10,153,125,LBS_OWNERDRAWFIXED | 
+                    LBS_HASSTRINGS | LBS_USETABSTOPS | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_HSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_POSX,213,23,20,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_POSY,213,38,20,13,ES_AUTOHSCROLL
+    COMBOBOX        IDC_ACTION,191,68,90,109,CBS_DROPDOWN | WS_VSCROLL | 
+                    WS_TABSTOP
+    EDITTEXT        IDC_WAITTIME,214,85,30,13,ES_AUTOHSCROLL
+    PUSHBUTTON      "追加(&A)",IDC_ADD,172,109,40,15
+    CONTROL         "なにもしない",IDC_NOACTION,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP | WS_TABSTOP,178,143,52,10
+    CONTROL         "ログオフ",IDC_LOGOFF,"Button",BS_AUTORADIOBUTTON,239,
+                    143,40,10
+    CONTROL         "シャットダウン",IDC_SHUTDOWN,"Button",
+                    BS_AUTORADIOBUTTON,178,155,56,10
+    CONTROL         "再起動",IDC_REBOOT,"Button",BS_AUTORADIOBUTTON,239,156,
+                    37,10
+    DEFPUSHBUTTON   "OK",IDOK,92,178,50,14
+    PUSHBUTTON      "ｷｬﾝｾﾙ",IDCANCEL,154,178,50,14
+    LTEXT           "x座標 :",IDC_STATIC,189,25,22,8
+    LTEXT           "y座標 :",IDC_STATIC,189,40,22,8
+    LTEXT           "動作 :",IDC_STATIC,192,55,18,8
+    GROUPBOX        "データ内容",IDC_STATIC,172,11,117,94
+    LTEXT           "待ち時間 :",IDC_STATIC,179,87,31,8
+    LTEXT           "mm秒",IDC_STATIC,247,87,18,8
+    LTEXT           "削除 : データ選択後、 [ Delete ] キー",IDC_STATIC,10,
+                    140,111,8
+    LTEXT           "追加 : データ内容を編集後、 [ 追加 ] ボタンを押す",
+                    IDC_STATIC,10,151,148,8
+    LTEXT           "変更 : データ選択後、データ内容を編集",IDC_STATIC,10,
+                    162,116,8
+    GROUPBOX        "再生後の特殊行動",IDC_STATIC,172,131,117,41
+    PUSHBUTTON      "変更(&C)",IDC_CHANGE,217,109,40,15
+END
+
+IDD_WAIT DIALOG DISCARDABLE  0, 0, 187, 53
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION
+CAPTION "板ネズミ"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    PUSHBUTTON      "ｷｬﾝｾﾙ",IDCANCEL,68,36,50,14
+    LTEXT           "Static",IDC_WAITINFO,13,15,161,8
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    "IDD_OPTION", DIALOG
+    BEGIN
+        LEFTMARGIN, 3
+        RIGHTMARGIN, 236
+        TOPMARGIN, 3
+        BOTTOMMARGIN, 236
+    END
+
+    "IDD_EDIT_DATA", DIALOG
+    BEGIN
+        LEFTMARGIN, 3
+        RIGHTMARGIN, 296
+        TOPMARGIN, 3
+        BOTTOMMARGIN, 192
+    END
+
+    "IDD_WAIT", DIALOG
+    BEGIN
+        LEFTMARGIN, 3
+        RIGHTMARGIN, 184
+        TOPMARGIN, 3
+        BOTTOMMARGIN, 50
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_RECORD              ICON    DISCARDABLE     "record.ico"
+IDI_PLAY                ICON    DISCARDABLE     "play.ico"
+IDI_MAIN                ICON    DISCARDABLE     "icon1.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_EDIT_DATA DLGINIT
+BEGIN
+    IDC_ACTION, 0x403, 13, 0
+0x6f6d, 0x7375, 0x2065, 0x6d27, 0x766f, 0x2765, "\000" 
+    IDC_ACTION, 0x403, 22, 0
+0x6f6d, 0x7375, 0x2065, 0x4c27, 0x6220, 0x7475, 0x6f74, 0x206e, 0x6f64, 
+0x6e77, 0x0027, 
+    IDC_ACTION, 0x403, 20, 0
+0x6f6d, 0x7375, 0x2065, 0x4c27, 0x6220, 0x7475, 0x6f74, 0x206e, 0x7075, 
+0x0027, 
+    IDC_ACTION, 0x403, 30, 0
+0x6f6d, 0x7375, 0x2065, 0x4c27, 0x6220, 0x7475, 0x6f74, 0x206e, 0x6f64, 
+0x6275, 0x656c, 0x6320, 0x696c, 0x6b63, 0x0027, 
+    IDC_ACTION, 0x403, 22, 0
+0x6f6d, 0x7375, 0x2065, 0x5227, 0x6220, 0x7475, 0x6f74, 0x206e, 0x6f64, 
+0x6e77, 0x0027, 
+    IDC_ACTION, 0x403, 20, 0
+0x6f6d, 0x7375, 0x2065, 0x5227, 0x6220, 0x7475, 0x6f74, 0x206e, 0x7075, 
+0x0027, 
+    IDC_ACTION, 0x403, 30, 0
+0x6f6d, 0x7375, 0x2065, 0x5227, 0x6220, 0x7475, 0x6f74, 0x206e, 0x6f64, 
+0x6275, 0x656c, 0x6320, 0x696c, 0x6b63, 0x0027, 
+    IDC_ACTION, 0x403, 22, 0
+0x6f6d, 0x7375, 0x2065, 0x4d27, 0x6220, 0x7475, 0x6f74, 0x206e, 0x6f64, 
+0x6e77, 0x0027, 
+    IDC_ACTION, 0x403, 20, 0
+0x6f6d, 0x7375, 0x2065, 0x4d27, 0x6220, 0x7475, 0x6f74, 0x206e, 0x7075, 
+0x0027, 
+    IDC_ACTION, 0x403, 30, 0
+0x6f6d, 0x7375, 0x2065, 0x4d27, 0x6220, 0x7475, 0x6f74, 0x206e, 0x6f64, 
+0x6275, 0x656c, 0x6320, 0x696c, 0x6b63, 0x0027, 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_STATUS_NORMAL       "記録 ... Shift + F1-F5     再生 ... F1-F5"
+    IDS_STATUS_RECORD       "キャンセル ... [ESC]     終了 ... [Shift + F%d]"
+    IDS_STATUS_PLAY         "キャンセル ... [ESC]"
+END
+
+#endif    // 日本語 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
